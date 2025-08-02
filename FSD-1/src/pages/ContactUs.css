@@ -1,0 +1,129 @@
+.contactUsPage {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+              url('../assets/food.jpg') center/cover no-repeat fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.contactSection {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 50px 40px;
+  width: 100%;
+  max-width: 1000px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.contactSection h2 {
+  font-size: 2.7rem;
+  margin-bottom: 10px;
+  color: #fff;
+  text-align: center;
+  font-weight: bold;
+}
+
+.contactSection p.subtitle {
+  font-size: 1.25rem;
+  color: #ddd;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.contactCard {
+  background-color: rgba(255, 255, 255, 0.06);
+  padding: 25px 20px;
+  border-radius: 14px;
+  margin-bottom: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.contactCard:hover {
+  transform: translateY(-5px);
+}
+
+.contactCard h4 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.contactCard p,
+.contactCard strong {
+  color: #e8e8e8;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.form-control {
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 1rem;
+  margin-bottom: 18px;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control::placeholder {
+  color: #ccc;
+}
+
+.form-control:focus {
+  background-color: rgba(255, 255, 255, 0.2);
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+}
+
+.btn-danger {
+  background-color: #770303;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(119, 3, 3, 0.5);
+}
+
+.btn-danger:hover {
+  background-color: #a10606;
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(255, 0, 0, 0.3);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.contactSection .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px; /* Horizontal gap */
+  justify-content: center;
+}
+
+/* Custom column styling */
+.contactSection .col-md-6 {
+  flex: 1 1 45%; /* Adjust the width to fit two boxes with gap */
+  min-width: 300px; /* Ensures stacking on small screens */
+}

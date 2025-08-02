@@ -1,0 +1,46 @@
+.registerPage {
+  position: relative;
+  min-height: 100vh;
+  background: url('../assets/food.jpg') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.registerContent {
+  position: relative;
+  background-color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  z-index: 2;
+  max-width: 600px;
+  width: 100%;
+}
+
+.formGroup input,
+.formGroup textarea,
+.formGroup select {
+  background-color: #f8f9fa;
+  border: 1px solid #ced4da;
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus,
+.formGroup select:focus {
+  border-color: #007bff;
+  outline: none;
+  background-color: #fff;
+}

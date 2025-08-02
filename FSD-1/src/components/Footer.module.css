@@ -1,0 +1,39 @@
+.footer {
+  padding: 20px 20px;
+  background-color: #770303;  
+  color: white;
+}
+
+.footerContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.footerSection {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footerLinks {
+  list-style: none;
+  padding: 0;
+}
+
+.footerLinks li {
+  margin-bottom: 8px;
+}
+
+.footerLinks a {
+  color: white;
+  text-decoration: none;
+}
+
+.footerBottom {
+  text-align: center;
+  margin-top: 10px;
+  border-top: 1px solid #888; 
+  padding-top: 6px;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,95 @@
+/* src/components/Navbar.module.css */
+.navbar {
+  background-color: #770303;
+  padding: 0.5rem 1rem;
+}
+
+.brand {
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.brand:hover {
+  opacity: 0.9;
+}
+
+.navLink {
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.navLink:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.searchInput {
+  min-width: 200px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.searchInput::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.loginBtn {
+  background-color: white;
+  color: #770303;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.loginBtn:hover {
+  background-color: #f8f9fa;
+  transform: translateY(-1px);
+}
+
+/* Mobile styles */
+@media (max-width: 992px) {
+  .navbar {
+    padding: 0.5rem;
+  }
+  
+  .navLink {
+    margin: 0.25rem 0;
+    padding: 0.5rem;
+  }
+  
+  .searchInput {
+    margin-top: 0.5rem;
+    width: 100%;
+  }
+  
+  .loginBtn {
+    margin-top: 0.5rem;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.avatar:hover {
+  transform: scale(1.05);
+}
+
+.dropdown-item {
+  transition: all 0.2s ease;
+}
+
+.loginBtn {
+  transition: all 0.2s ease;
+}

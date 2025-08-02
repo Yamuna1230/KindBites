@@ -1,0 +1,80 @@
+.alertsPage {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+              url('../assets/food.jpg') center/cover fixed no-repeat;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;  /* Centers the content horizontally */
+  justify-content: center;  /* Centers the content vertically */
+}
+
+.alertsPage::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  z-index: 0;
+}
+
+.alertsSection {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.sectionText {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  line-height: 1.6;
+  color: #ddd;
+}
+
+.alertCard {
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;  /* Rounded corners */
+  text-align: left;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  max-width: 700px;  /* Controls the width of the alert box */
+  width: 100%;  /* Ensures responsiveness */
+  margin: 10px auto;  /* Centers the box */
+}
+
+.alertTitle {
+  font-size: 1.8rem;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.alertCard p {
+  font-size: 1.1rem;
+  color: #e0e0e0;
+}
+
+.alertCard button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border-radius: 5px;
+  font-size: 1.1rem;
+}
+
+/* New color scheme that suits the red theme */
+.alert-urgent {
+  background-color: rgba(251, 246, 246, 0.066);  /* Dark Red */
+}
+
+.alert-daily {
+  background-color:rgba(119, 3, 3, 0.066);  /* Light Red */
+}

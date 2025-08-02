@@ -1,0 +1,94 @@
+.trackHistoryPage {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+              url('../assets/food.jpg') center/cover fixed no-repeat;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.trackHistoryPage::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  z-index: 0;
+}
+
+.historySection {
+  position: relative;
+  z-index: 1;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.historyContainer {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.historyTitle {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+.historyTable {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: transparent;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.historyTable th,
+.historyTable td {
+  padding: 16px 20px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.historyTable th {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.historyTable td {
+  color: #eaeaea;
+}
+
+
+.statusDelivered {
+  color: #fff;
+  background-color: #2e7d32; /* Green */
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  display: inline-block;
+  font-weight: bold;
+}
+
+
+.historyTable th {
+  background: rgba(60, 165, 81, 0.2); /* Soft green translucent background */
+  color: #e9ffe9;                       /* Light greenish-white text */
+  font-weight: 600;
+  backdrop-filter: blur(4px);          /* Soft blur for a modern glass effect */
+}
+.historyTable th:first-child {
+  border-top-left-radius: 8px;
+}
+
+.historyTable th:last-child {
+  border-top-right-radius: 8px;
+}
